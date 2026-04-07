@@ -1,0 +1,26 @@
+Esse programa deverá
+
+1- Ter um menu de opções
+2- Opção de adicionar pedido{
+    1- Vincular pedido ao telefone e nome do usuário
+    2- Colocar horário de retirada do usuário
+    3- Opção de finalizar pedido
+    4- Opção de Cancelar pedido
+}
+
+3- Opção de adicionar cliente{
+    1- Adicionar clientes com informação de nome, telefone e quantidade de pedidos
+    2- Criar ID para cada cliente automaticamente
+}
+4- Listagem de clientes
+5- Serviço de histórico e contabilidade de pedidos dos clientes{
+    1- Opção de adicionar pedido com valor e data
+    2- Mostrar resumo de pedidos com descrição e valor total do período
+    3- Entregar mensagem pronta para copiar e enviar ao número do cliente
+    4- Colocar período/pedidos como pagos 
+}
+6- Banco de dados que tenha todos os itens anteriores{
+    1- Clientes
+    2- Pedidos
+}
+7- Notificação a cada fim de período para cobranças
